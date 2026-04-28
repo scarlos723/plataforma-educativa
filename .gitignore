@@ -1,1 +1,71 @@
+# ===== AGENT SKILLS & CONFIGURATIONS =====
+# Skills y configuraciones de agentes
+.agents/
+.agent/
+.skills/
 AGENTS.md
+
+# Archivos de configuración de agentes
+.instructions.md
+.prompt.md
+.agent.md
+SKILL.md
+skills.md
+
+# ===== MCP (MODEL CONTEXT PROTOCOL) =====
+mcp.json
+mcp/
+.mcp/
+
+# ===== VS CODE CONFIGURATIONS =====
+# Configuraciones locales de VS Code (pero no extensiones)
+.vscode/
+
+# ===== NODE & PACKAGE MANAGERS =====
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+package-lock.json
+
+# ===== BUILD & DIST DIRECTORIES =====
+dist/
+build/
+.next/
+out/
+*.bundle.*
+
+# ===== RUNTIME & ENVIRONMENT =====
+.env
+.env.local
+.env.*.local
+*.pid
+
+# ===== OS & EDITOR TEMP FILES =====
+.DS_Store
+.vscode/
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+*.log
+
+# ===== DEVELOPMENT ARTIFACTS =====
+.cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+.coverage
+.eslintcache
+
+# ===== DATABASE & SECRETS =====
+*.db
+*.sqlite
+*.sqlite3
+.secrets/
+
+# ===== MISCELLANEOUS =====
+.vagrant/
+.bundle/
+*.bak
